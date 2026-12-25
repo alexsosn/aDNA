@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using this metadata. Cite the GenBank sequences separately."
+type: software
+title: "Primate mitochondrial phylogeny"
+abstract: "A Jupyter notebook that downloads complete mitochondrial genomes of apes, monkeys, modern humans and ancient hominins from NCBI GenBank and builds phylogenetic trees."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/aDNA"
+license: MIT
+keywords:
+  - "ancient DNA"
+  - "phylogenetics"
+  - "mitochondrial genome"
